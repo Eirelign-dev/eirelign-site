@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us — Éirelign</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner container">
+      <div class="brand-compact">
+        <div class="site-title">Éirelign</div>
+        <small>Dublin, Ireland — Est. 2023</small>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="your-way.html">Your Way</a>
+        <a href="tutorial.html">Tutorial</a>
+        <a href="contact.html" aria-current="page">Contact Us</a>
+        <a href="cart.html">Cart <span class="badge">0</span></a>
+      </nav>
+      <div class="actions">
+        <a href="cart.html">Cart <span class="badge">0</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h2>Contact Us</h2>
+      <p>We’d love to hear from you. Fill out the form below and we’ll get back to you shortly.</p>
+      <form action="https://formspree.io/f/mqayqwbg" method="POST" style="max-width: 600px;">
+        <div style="margin-bottom: 1rem;">
+          <label for="name">Name</label><br/>
+          <input type="text" id="name" name="name" required style="width: 100%; padding: .5rem;"/>
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <label for="email">Email</label><br/>
+          <input type="email" id="email" name="email" required style="width: 100%; padding: .5rem;"/>
+        </div>
+        <div style="margin-bottom: 1rem;">
+          <label for="message">Message</label><br/>
+          <textarea id="message" name="message" rows="6" required style="width: 100%; padding: .5rem;"></textarea>
+        </div>
+        <button type="submit" style="background: var(--brand-2); color: white; padding: .75rem 1.25rem; border: none; border-radius: .5rem;">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2023 Éirelign. All rights reserved.</p>
+  </footer>
+</body>
+</html>
